@@ -2,7 +2,7 @@
 title = "Summer Survival Guide for Parents: 5 Fun Ways to Keep Kids Entertained"
 description = "Discover 5 creative and educational activities to keep your kids engaged this summer, from outdoor adventures to digital creativity with Artizio!"
 date = 2024-06-15T10:00:00Z
-draft = false
+draft = true
 featured_image = "/images/posts/summer-survival-guide.png"
 images = ["/images/posts/summer-survival-guide.png"]
 author = "Artizio Team"

@@ -20,7 +20,7 @@ theme = 'ananke'
 
 [params]
   author = 'Ribicube LLC'
-  description = 'Create coloring pages from photos, moods, or your imagination. Color in-app or print. Collect stars to unlock new styles. Great for mindful breaks and creative gifts.'
+  description = 'Color your memories. Turn your own photos, moods, or ideas into calming coloring pages. Color in-app or print, with no ads. Made for mindful breaks, pet portraits, and personal gifts.'
   show_reading_time = false
   recent_posts_number = 3
   background_color_class = 'artizio-gradient'
