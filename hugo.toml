@@ -28,6 +28,12 @@ theme = 'ananke'
   site_logo = 'images/logo/artizio-logo-icon.png'
   favicon = 'favicon.ico'
 
+# PostHog web analytics (production builds only; see layouts/partials/posthog.html).
+# The project token is a public, write-only key: it is safe in page source.
+[params.posthog]
+  token = 'phc_sarT8DqRybZmhywmRZaR52UcdsdyzuG2wYHipaHUTHzz'
+  host = 'https://us.i.posthog.com'
+
 [params.ananke.social.follow]
   networks = ["instagram", "facebook"]
 
