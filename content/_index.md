@@ -1,12 +1,12 @@
 ---
 title: "Turn Photos into Coloring Pages"
-description: "Choose a style, color in-app, or print anytime. Perfect for relaxing, travel memories, and creative gifts."
+description: "Color your memories. Turn your own photos into calming coloring pages, then color in-app or print. Made for relaxing, pet portraits, travel memories, and personal gifts."
 featured_image: ""
 ---
 
 # What is Artizio?
 
-Artizio turns your photos, moods, or ideas into relaxing, print-ready coloring pages. Whether it's a pet portrait, a travel memory, a favorite moment, a scene from your imagination, or a page matched to your mood, Artizio creates clean outlines that are easy to color digitally or on paper.
+Artizio lets you color your memories. It turns your own photos, your mood, or an idea into a relaxing, print-ready coloring page: a pet portrait, a travel memory, a favorite moment, or a scene matched to how you feel. Every page has clean outlines that are easy to color digitally or on paper, with no ads to interrupt you.
 
 Color in the app with tap-to-fill or Apple Pencil, or print high-quality pages for offline coloring anytime.
 
@@ -77,7 +77,7 @@ Color in the app with tap-to-fill or Apple Pencil, or print high-quality pages f
 - **Color in the App**: Tap-to-fill with your finger or Apple Pencil
 - **Print and Share**: Export high-quality pages for printing or sharing
 - **Save Progress**: Come back and continue coloring anytime
-- **Works for Everyone**: Calming for adults, fun for kids
+- **Calm by Design**: No ads and no clutter, just you and your page
 
 ## Great For
 
@@ -85,11 +85,11 @@ Color in the app with tap-to-fill or Apple Pencil, or print high-quality pages f
 - **Pet Portraits**: Turn photos of your pets into colorable art
 - **Travel Memories**: Transform vacation photos into keepsakes
 - **Creative Gifts**: Make personalized coloring pages for friends and family
-- **Teachers and Homeschooling**: Create custom educational materials
+- **Holiday Keepsakes**: Turn family and pet photos into festive pages and cards to color
 
 ## Download Artizio
 
-Ready for a calming creative experience? Download Artizio and turn your photos, moods, and ideas into coloring art.
+Ready for a calming creative break? Download Artizio and start coloring your memories.
 
 <div style="text-align: center; margin: 2rem 0;">
   <a href="https://apps.apple.com/us/app/artizio/id6748326716" class="cta-button cta-button-primary">
