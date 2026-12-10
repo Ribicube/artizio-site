@@ -8,7 +8,7 @@ featured_image: ""
 
 Artizio lets you color your memories. It turns your own photos, your mood, or an idea into a relaxing, print-ready coloring page: a pet portrait, a travel memory, a favorite moment, or a scene matched to how you feel. Every page has clean outlines that are easy to color digitally or on paper, with no ads to interrupt you.
 
-Color in the app with tap-to-fill or Apple Pencil, or print high-quality pages for offline coloring anytime.
+Color in the app with tap-to-fill or Apple Pencil, or print high-quality pages for offline coloring anytime. Every page you make is kept in My Pages with your coloring, and any page can become a greeting card to send or print.
 
 ## See Artizio in Action
 
@@ -75,8 +75,9 @@ Color in the app with tap-to-fill or Apple Pencil, or print high-quality pages f
 - **Multiple Outline Styles**: Pick from various styles: simple, detailed, sketch, charcoal, and more
 - **Unlock hidden styles**: Collect stars while we generate your pages to unlock new hidden styles
 - **Color in the App**: Tap-to-fill with your finger or Apple Pencil
-- **Print and Share**: Export high-quality pages for printing or sharing
-- **Save Progress**: Come back and continue coloring anytime
+- **My Pages**: Every page you create is kept, and your coloring saves itself, so you can pick up where you left off
+- **Make a Card**: Turn any page into a greeting card with a festive frame and your own message
+- **Print and Share**: Save to Photos, share, or print pages and cards, with cards at real card size
 - **Calm by Design**: No ads and no clutter, just you and your page
 
 ## Great For
@@ -85,7 +86,7 @@ Color in the app with tap-to-fill or Apple Pencil, or print high-quality pages f
 - **Pet Portraits**: Turn photos of your pets into colorable art
 - **Travel Memories**: Transform vacation photos into keepsakes
 - **Creative Gifts**: Make personalized coloring pages for friends and family
-- **Holiday Keepsakes**: Turn family and pet photos into festive pages and cards to color
+- **Holiday Cards**: Turn family and pet photos into festive pages, then make them into cards to send or print
 
 ## Download Artizio
 
@@ -105,7 +106,7 @@ Ready for a calming creative break? Download Artizio and start coloring your mem
 1. **Pick Your Source**: Snap a photo, describe a mood, or type any scene you imagine
 2. **Pick from various styles:** simple, detailed, minimal, sketch, pattern, blueprint, charcoal, and more
 3. **Create**: One tap transforms your idea into a coloring page
-4. **Color or Print**: Bring it to life in the app or print it out
+4. **Color, Keep or Send**: Color it in the app, come back to it in My Pages, print it, or make it a card
 
 
 *Artizio is brought to you by Ribicube LLC - creating apps that help you relax and express your creativity.*
