@@ -8,7 +8,7 @@ build:
 
 ## Artizio - Coloring Book Maker
 
-**Last Updated:** July 8, 2025
+**Last Updated:** December 10, 2026
 
 ---
 
@@ -51,6 +51,7 @@ We collect personal information that you voluntarily provide to us when you expr
 **Personal Information Provided by You.** The personal information that we collect depends on the context of your interactions with us and the Services, the choices you make, and the products and features you use. The personal information we collect may include the following:
 
 * images and photos you select to convert into coloring pages
+* text you type to describe a scene, and the mood you choose, when you create a page that way
 * email address and name if you contact us via email
 
 **Sensitive Information.** We do not process sensitive information.
@@ -65,6 +66,22 @@ We collect personal information that you voluntarily provide to us when you expr
 This information is primarily needed to maintain the security and operation of our application(s), for troubleshooting, and for our internal analytics and reporting purposes.
 
 All personal information that you provide to us must be true, complete, and accurate, and you must notify us of any changes to such personal information.
+
+### How Artizio handles your photos, pages and usage data
+
+**_In Short:_** _Your photos and prompts are used only to create your coloring page. Your pages and your coloring stay on your device. We collect usage data to understand how the app is used, and it never includes your photos, your prompts or your pages._
+
+**Creating a page.** When you create a coloring page, the photo, text or mood you chose is sent to our server and passed to an artificial intelligence image service (Google, fal.ai or OpenAI) that generates the page. We use it only for that purpose. We do not keep your photos, your text or your generated pages on our servers once your page has been delivered to you. The image services process them under their own terms and privacy policies and may keep them for a limited time.
+
+**Your pages and your coloring.** The pages you create, your coloring, and any greeting cards you make are stored on your device only, inside the app. We cannot see them. They are included in your device's backup if you use one, and they are removed if you delete the app. A copy leaves the app only when you choose to save it to your photo library, print it, or share it. The text you add to a card stays on your device.
+
+**Usage data in the app.** We use PostHog, an analytics service, to understand how the app is used so that we can improve it. This includes actions such as creating a page, the style and mode you chose, opening your pages, exporting, and viewing or completing a purchase screen, together with your device model, operating system version, app version, approximate location derived from your IP address (country and region), and a random identifier created for your installation of the app. It does not include your photos, the text of your prompts, your pages, your coloring, or your name or email address. We do not use this data to track you across other companies' apps or websites.
+
+**Usage data on our server.** When a page is generated, our server records which mode and style were used, how long it took, and whether it succeeded. It does not record your photo or the text of your prompt.
+
+**Subscriptions.** We use Superwall to show subscription offers and to know whether a subscription is active. Purchases are processed by Apple. We do not receive your payment card details.
+
+**Our website.** Our website uses PostHog, configured so that it does not store cookies or other data on your device, and Google Analytics, which uses cookies, to measure visits.
 
 ### Information automatically collected
 
@@ -106,6 +123,15 @@ The information we collect includes:
 
 **Vendors, Consultants, and Other Third-Party Service Providers.** We may share your data with third-party vendors, service providers, contractors, or agents ("**third parties**") who perform services for us or on our behalf and require access to such information to do that work.
 
+The service providers we use are:
+
+* **Image generation:** Google, fal.ai and OpenAI receive the photo, text or mood you chose, in order to generate your coloring page.
+* **Analytics:** PostHog receives the usage data described above. Google Analytics receives information about visits to our website.
+* **Subscriptions:** Superwall receives information about subscription offers shown and subscription status. Apple processes purchases.
+* **Hosting:** Render hosts our server and GitHub hosts our website.
+
+We do not sell your personal information.
+
 We may need to share your personal information in the following situations:
 * **Business Transfers.** We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.
 
@@ -113,7 +139,7 @@ We may need to share your personal information in the following situations:
 
 **_In Short:_** _We may use cookies and other tracking technologies to collect and store your information._
 
-We may use cookies and similar tracking technologies (like web beacons and pixels) to access or store information.
+We may use cookies and similar tracking technologies (like web beacons and pixels) to access or store information. The Artizio app does not use cookies. On our website, Google Analytics uses cookies; PostHog is configured not to.
 
 ## 6. HOW DO WE HANDLE YOUR SOCIAL LOGINS?
 
