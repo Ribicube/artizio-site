@@ -71,7 +71,7 @@ All personal information that you provide to us must be true, complete, and accu
 
 **_In Short:_** _Your photos and prompts are used only to create your coloring page. Your pages and your coloring stay on your device. We collect usage data to understand how the app is used, and it never includes your photos, your prompts or your pages._
 
-**Creating a page.** When you create a coloring page, the photo, text or mood you chose is sent to our server and passed to an artificial intelligence image service (Google, fal.ai or OpenAI) that generates the page. We use it only for that purpose. We do not keep your photos, your text or your generated pages on our servers once your page has been delivered to you. The image services process them under their own terms and privacy policies and may keep them for a limited time.
+**Creating a page.** When you create a coloring page, the photo, text or mood you chose is sent to our server and passed to a third-party artificial intelligence image generation provider that generates the page. We use it only for that purpose. We do not keep your photos, your text or your generated pages on our servers once your page has been delivered to you. Our image generation providers process them under their own terms and privacy policies and may keep them for a limited time.
 
 **Your pages and your coloring.** The pages you create, your coloring, and any greeting cards you make are stored on your device only, inside the app. We cannot see them. They are included in your device's backup if you use one, and they are removed if you delete the app. A copy leaves the app only when you choose to save it to your photo library, print it, or share it. The text you add to a card stays on your device.
 
@@ -125,7 +125,7 @@ The information we collect includes:
 
 The service providers we use are:
 
-* **Image generation:** Google, fal.ai and OpenAI receive the photo, text or mood you chose, in order to generate your coloring page.
+* **Image generation:** Our third-party AI image generation providers receive the photo, text or mood you chose, in order to generate your coloring page.
 * **Analytics:** PostHog receives the usage data described above. Google Analytics receives information about visits to our website.
 * **Subscriptions:** Superwall receives information about subscription offers shown and subscription status. Apple processes purchases.
 * **Hosting:** Render hosts our server and GitHub hosts our website.
